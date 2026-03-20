@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+body {
+    height: 100vh;
+}
+
+.container {
+    padding: 16px;
+}
+
+.buttons-container {
+    margin-bottom: 16px;
+    width: 280px;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 8px;
+}
+
+.buttons-container button {
+    border: none;
+    background: rgb(250, 247, 247);
+    color: rgb(0, 0, 0);
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 7px;
+    height: 32px;
+    transition: filter 0.2s;
+}
+
+.buttons-container button:hover {
+    filter: brightness(0.9);
+}
+
+.content-container {
+    display: flex;
+}
+
+.grid {
+    width: 200px;
+    height: 400px;
+    background: rgb(29, 31, 29);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid div {
+    width: 20px;
+    height: 20px;
+}
+
+.container-right {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+}
+
+.mini-grid {
+    width: 120px;
+    height: 120px;
+    background: rgb(98, 105, 98);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.mini-grid div {
+    width: 20px;
+    height: 20px;
+}
+
+.content-right h3 {
+    font-size: 32px;
+    margin-top: 24px;
+}
+
+.shapePainted {
+    background-color: red;
+    border: 2px solid black;
+}
+.blue{
+    background: linear-gradient(to right, blue,grey);
+}
+.yellow{
+    background: linear-gradient(to right,yellow,rgb(255, 255, 142));
+}
+.red{
+      background: linear-gradient(to right, red,rgb(233, 79, 79))
+}
+.orange{
+    background: linear-gradient(to right, orange,rgb(253, 204, 112));
+}
+.pink{
+      background: linear-gradient(to right,pink,rgb(138, 72, 83))
+}
+.mobile-buttons-container{
+    margin-top: 20px;
+    max-width: 300px;
+    display: none;
+    grid-template-columns: repeat(4, 2fr);
+    grid-template-rows: 54px 54px;
+    gap: 14px;
+    
+
+
+    
+
+
+}
+
+
+
+/* responsividade*/
+@media (max-width: 1024px) {
+    .mobile-buttons-container{
+        display: grid;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .content-right{
+        margin-left: 16px;
+    }
+    .content-right h3{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .score{
+        display: block;
+    }
+}
